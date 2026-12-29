@@ -1,6 +1,6 @@
 #!/bin/sh
 set -e
-UUID="${UUID:-db3dcafe-8419-4167-86f8-ddf0e120e5e1}"
+: "${UUID:?UUID env required}"
 WS_PATH="${WS_PATH:-/a7f3c9e21b}"
 PORT="${PORT:-8080}"
 TRANSPORT="${TRANSPORT:-ws}"
